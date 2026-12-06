@@ -9,7 +9,7 @@ This repository is organized into multiple standalone project files.
 - [Three-Tier Data Center Network](https://github.com/Explorelrt/networking-with-cisco-packet-tracer/blob/main/Three-Tier%20Data%20Center%20Network.pkt)
 - [Three-Tier Office Network](https://github.com/Explorelrt/networking-with-cisco-packet-tracer/blob/main/Three-Tier%20Office%20Network.pkt)
 
-# Key Features and Design Elements:
+## Key Features and Design Elements:
 
 -   Hierarchical Design: The network follows the Cisco three-layer hierarchical model (Core, Distribution, and Access) to ensure modularity, scalability, and ease of troubleshooting.
 
@@ -49,6 +49,6 @@ This repository is organized into multiple standalone project files.
 
 - Wireless Connectivity: Wireless Access Points (WAPs) are deployed throughout space to provide seamless wireless connectivity for mobile devices. The WAPs are configured to broadcast separate SSIDs for employees and guests, with appropriate security measures (e.g., WPA2 Enterprise for employees, Captive Portal for guests).
 
-# Conclusion:
+## Conclusion:
 
 These packet tracer designs provide a solid foundation, meeting the requirements for scalability, security, performance, and redundancy. It adheres to industry best practices and can be easily adapted to accommodate future growth and technological advancements.
