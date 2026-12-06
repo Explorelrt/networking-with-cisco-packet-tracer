@@ -1,5 +1,13 @@
-# Objective:
-The primary objective of this project is to design and implement a scalable, secure, and efficient network infrastructure.
+# Networking with Cisco Packet Tracer
+The primary objective of this project is to design and implement a scalable, secure, and efficient network infrastructure. Repository contains .pkt files with network design.
+
+### Repository Structure
+This repository is organized into multiple standalone project files. 
+- [Home Network](https://github.com/Explorelrt/networking-with-cisco-packet-tracer/blob/main/Home%20Network.pkt)
+- [Internet Service Provider Network](https://github.com/Explorelrt/networking-with-cisco-packet-tracer/blob/main/Internet%20Service%20Provider%20Network.pkt)
+- [Spine-Leaf Data Center Network](https://github.com/Explorelrt/networking-with-cisco-packet-tracer/blob/main/Spine-Leaf%20Data%20Center%20Network.pkt)
+- [Three-Tier Data Center Network](https://github.com/Explorelrt/networking-with-cisco-packet-tracer/blob/main/Three-Tier%20Data%20Center%20Network.pkt)
+- [Three-Tier Office Network](https://github.com/Explorelrt/networking-with-cisco-packet-tracer/blob/main/Three-Tier%20Office%20Network.pkt)
 
 # Key Features and Design Elements:
 
