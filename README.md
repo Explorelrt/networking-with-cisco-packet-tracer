@@ -1,5 +1,3 @@
-# networking-with-cisco-packet-tracer
-
 # Objective:
 The primary objective of this project is to design and implement a scalable, secure, and efficient network infrastructure.
 
